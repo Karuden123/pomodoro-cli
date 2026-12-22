@@ -1,0 +1,13 @@
+# Исполняемые файлы (бинарники)
+*.exe
+*.out
+index.exe
+main.exe
+
+# Файлы логов и истории
+pomodoro_log.txt
+
+# Папка сборки CMake
+build/
+.vs/
+.vscode/
